@@ -48,7 +48,7 @@ Requirements `simaps-api/requirements.txt` <br/>
 
 API is deployed with Google Cloud Run. Service is executed with a service account with Client Cloud SQL role. <br/>
 
-CI is configured with GitHub Actions. A docker image is build and pushed to Google Artifact Registry. Then container is deployed to Cloud Run. Another service account is used, and credentials are defined in GitHub Actions secrets and variables. <br/>
+CI is configured with GitHub Actions. A docker image is build and pushed to Google Artifact Registry. Then a new service version is created on Cloud Run. Another service account is used, and credentials are defined in GitHub Actions secrets and variables. <br/>
 
 Firebase Hosting is integrated in order to enable custom domain for the [API](https://api.kavaleapp.com).
 
